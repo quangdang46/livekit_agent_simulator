@@ -18,7 +18,7 @@
 Standalone MCP server + CLI (`lks`). Black-box testing: no imports from the agent under test, no edits to its code or `.env`.
 
 > [!NOTE]
-> **Repository status: archived.** I no longer have a use case for this project, so the repo is archived and no longer maintained — no feature work, no bug fixes, and no outside contributions. The code, docs, installers, and release artifacts remain available as-is for anyone who finds them useful. If a use case comes up again someday, I may unarchive and resume maintenance.
+> **Repository status: archived.** I no longer have a use case for this project, so the repo is archived. It is frozen as-is: existing features, docs, installers, and release artifacts remain available and usable, but there will be no new features, bug fixes, or maintenance. If a use case comes up again someday, I may unarchive and resume maintenance.
 
 <div align="center">
 <h3>Quick Install</h3>
