@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Repository status: archived.** This project is frozen as-is: existing features, docs, installers, and release artifacts remain available and usable, but there will be no new features, bug fixes, or maintenance. If a use case comes up again someday, it may be unarchived and maintained again.
+
 # livekit-agent-simulator
 
 <div align="center">
@@ -16,9 +19,6 @@
 
 **Dial any LiveKit voice agent with an AI simulated caller — WebRTC room, inbound SIP, or outbound SIP — and keep a full forensic log.**  
 Standalone MCP server + CLI (`lks`). Black-box testing: no imports from the agent under test, no edits to its code or `.env`.
-
-> [!NOTE]
-> **Repository status: archived.** I no longer have a use case for this project, so the repo is archived. It is frozen as-is: existing features, docs, installers, and release artifacts remain available and usable, but there will be no new features, bug fixes, or maintenance. If a use case comes up again someday, I may unarchive and resume maintenance.
 
 <div align="center">
 <h3>Quick Install</h3>
